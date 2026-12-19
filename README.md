@@ -116,7 +116,6 @@ An app that can stop services is a target too. These are worth reading if you're
 | A scanned computer or device sending back `<script>` | Cleans banners and names, adds them as text only, strict Content Security Policy | `PortWarden.Core/Scanning/PortScanner.cs`, `PortWarden.Core/Devices/Mdns.cs`, `wwwroot/js/ui.js` |
 | A bug giving away administrator rights | The app runs as you, and only single firewall and service commands run as administrator | `Platform/*/*Elevation.cs` |
 
-The font is Atkinson Hyperlegible Next, under the SIL Open Font License (`wwwroot/fonts/LICENSE.txt`).
 
 ## How it works on each system
 
@@ -132,3 +131,9 @@ The font is Atkinson Hyperlegible Next, under the SIL Open Font License (`wwwroo
 | Asking permission | polkit | User Account Control | macOS password window |
 
 Manufacturer names come from the public IEEE list of hardware addresses.
+
+## License
+
+PortWarden is released under the [MIT License](LICENSE).
+
+The font is Atkinson Hyperlegible Next, under the SIL Open Font License (`src/PortWarden/wwwroot/fonts/LICENSE.txt`).
